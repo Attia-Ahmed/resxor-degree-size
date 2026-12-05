@@ -19,9 +19,11 @@ project:
     Frobenius descent) is replaced by an elementary lemma in characteristic 2 on maps that commute
     and are idempotent modulo a two-level flag of subspaces.
   authors:
-    - "Attia Ahmed"
+    - name: "Attia Ahmed"
+      orcid: "0009-0000-1970-1374"
   responsible_maintainers:
-    - "Attia Ahmed"
+    - name: "Attia Ahmed"
+      orcid: "0009-0000-1970-1374"
   license: "Apache-2.0"
 
 sources:
@@ -48,7 +50,8 @@ sources:
       source. The general (p, r) theorem is not formalized.
   - title: "A Sharpened Degree–Size Relation for Resolution over Parities"
     authors:
-      - "Attia Ahmed"
+      - name: "Attia Ahmed"
+        orcid: "0009-0000-1970-1374"
     type: "other"
     relationship: "other"
     author_endorsement: "n/a"
