@@ -35,6 +35,11 @@ Frobenius descent, is replaced by an elementary lemma in characteristic 2: for m
 and are idempotent modulo a two-level flag of subspaces, some subset sum retains half of the
 stacked rank.
 
+## Palomar registry
+
+Registered as [`PALOMAR-2026-12-05-000048`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000048&version=1) (version 1, commit `582aa33`, tag `v1.0`, Comparator
+configuration `comparator.json`).
+
 ## Status of the results
 
 - **Lean**: every declaration in the table below. Sorry-free; `#print axioms` gives exactly

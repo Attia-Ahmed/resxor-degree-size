@@ -5,6 +5,13 @@ title: "A Sharpened Degree–Size Relation for Resolution over Parities"
 version: 1.0.0
 license: Apache-2.0
 repository-code: "https://github.com/Attia-Ahmed/resxor-degree-size"
+identifiers:
+  - type: other
+    value: "PALOMAR-2026-12-05-000048"
+    description: "Palomar registry entry (version 1, commit 582aa33)"
+  - type: url
+    value: "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000048&version=1"
+    description: "Palomar registry entry page"
 authors:
   - given-names: Attia
     family-names: Ahmed
