@@ -1,0 +1,19 @@
+{
+  "challenge_module": "ResXor.Challenge",
+  "solution_module": "ResXor.PangThm11Dag",
+  "theorem_names": [
+    "ResXor.pangCor13_sharp_dag",
+    "ResXor.pang_lower_bound_sharp_dag",
+    "ResXor.pangCor13_sharp",
+    "ResXor.pang_lower_bound_sharp",
+    "ResXor.pangCor13_v2",
+    "ResXor.resxor_pc_of_size",
+    "ResXor.pangThm11_dag",
+    "ResXor.pangCor13_dag"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

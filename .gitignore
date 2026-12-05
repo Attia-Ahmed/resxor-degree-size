@@ -1,0 +1,25 @@
+.lake/
+*.olean
+*.ilean
+.DS_Store
+__pycache__/
+*.aux
+*.log
+*.fls
+*.fdb_latexmk
+*.out
+*.blg
+*.vtc
+*.synctex.gz
+*.bbl
+*.toc
+*.lof
+*.lot
+*.nav
+*.snm
+*.xdv
+*.dvi
+# Manuscript (kept locally, not published in this repository)
+paper/
+challenge-build-*/
+*.ndjson

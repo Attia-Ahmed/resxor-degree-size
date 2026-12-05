@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper as given in preferred-citation."
+type: software
+title: "A Sharpened Degree–Size Relation for Resolution over Parities"
+version: 1.0.0
+license: Apache-2.0
+repository-code: "https://github.com/Attia-Ahmed/resxor-degree-size"
+authors:
+  - given-names: Attia
+    family-names: Ahmed
+    orcid: "https://orcid.org/0009-0000-1970-1374"
+    affiliation: "Independent Researcher"
+keywords:
+  - proof complexity
+  - resolution over parities
+  - Res(⊕)
+  - polynomial calculus
+  - size–degree trade-off
+  - pseudo-ideals
+  - Lean
+preferred-citation:
+  type: article
+  title: "A Sharpened Degree–Size Relation for Resolution over Parities"
+  authors:
+    - given-names: Attia
+      family-names: Ahmed
+      orcid: "https://orcid.org/0009-0000-1970-1374"
+      affiliation: "Independent Researcher"
+  year: 2026
+  status: preprint
+  url: "https://github.com/Attia-Ahmed/resxor-degree-size"

@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ResXor.PencilChallenge",
+  "solution_module": "ResXor.PencilRank",
+  "theorem_names": [
+    "ResXor.exists_pencil_good",
+    "ResXor.pencil_average",
+    "ResXor.two_map_le"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

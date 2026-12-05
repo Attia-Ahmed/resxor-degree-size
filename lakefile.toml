@@ -1,0 +1,16 @@
+name = "ResXor"
+version = "0.1.0"
+defaultTargets = ["ResXor"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "f0469b25d97aef3998d4bc06f6f01da670b3d18e"
+
+[[lean_lib]]
+name = "ResXor"
+globs = ["ResXor", "ResXor.+"]
